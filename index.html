@@ -229,7 +229,7 @@ function updateAgent(a, dt, T){
 }
 
 // the pond, and what is on the other side of it
-const basin = new THREE.Mesh(new THREE.CylinderGeometry(PR, PR*0.75, 16, 64, 1, true), new THREE.MeshBasicMaterial({color:0x111a1b, side:THREE.BackSide}));
+const basin = new THREE.Mesh(new THREE.CylinderGeometry(PR, PR*0.75, 16, 64, 1, false), new THREE.MeshBasicMaterial({color:0x111a1b, side:THREE.BackSide}));
 basin.position.set(POND.x, -8, POND.z); scene.add(basin);
 const water = new THREE.Mesh(new THREE.CircleGeometry(PR, 64), new THREE.MeshBasicMaterial({color:0x0b1415, transparent:true, opacity:0.5, depthWrite:false}));
 water.rotation.x = -Math.PI/2; water.position.set(POND.x, -0.04, POND.z); scene.add(water);
