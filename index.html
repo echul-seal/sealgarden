@@ -85,7 +85,7 @@ function label(text, alpha=0.85){
 // ground, with a hole where the pond is
 const POND = new THREE.Vector3(22, 0, -8), PR = 6;
 const shape = new THREE.Shape();
-shape.moveTo(-80,-80); shape.lineTo(80,-80); shape.lineTo(80,80); shape.lineTo(-80,80); shape.lineTo(-80,-80);
+shape.moveTo(-400,-400); shape.lineTo(400,-400); shape.lineTo(400,400); shape.lineTo(-400,400); shape.lineTo(-400,-400);
 const hole = new THREE.Path(); hole.absarc(POND.x, -POND.z, PR, 0, Math.PI*2, true); shape.holes.push(hole);
 const groundGeo = new THREE.ShapeGeometry(shape, 64); groundGeo.rotateX(-Math.PI/2);
 scene.add(new THREE.Mesh(groundGeo, new THREE.MeshLambertMaterial({color:0x252e2b})));
